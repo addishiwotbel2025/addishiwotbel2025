@@ -35,7 +35,7 @@ I'm a Computer Science student at Hamilton College interested in software engine
 
 **[Zema — Music Across the Globe](https://zemamusicacrosstheglobe-addishiwot-dagnew-2026.streamlit.app)**
 
-A culturally-curated music recommender that goes beyond generic playlists — ranking songs across 21 global musical traditions using content-based filtering and RAG (TF-IDF retrieval), so listeners discover music in a way that builds cultural awareness alongside entertainment. Every recommendation comes with an embedded Spotify player for instant playback.
+A culturally curated music recommender that goes beyond generic playlists, ranking songs across 21 global musical traditions using content based filtering and RAG (TF-IDF retrieval), so listeners discover music in a way that builds cultural awareness alongside entertainment. Every recommendation comes with an embedded Spotify player for instant playback.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
